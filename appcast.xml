@@ -6,6 +6,18 @@
     <description>Updates for Beacon</description>
     <language>en</language>
     <item>
+      <title>Beacon 0.9.1</title>
+      <pubDate>Sun, 29 Nov 2026 21:37:53 +0000</pubDate>
+      <sparkle:version>64</sparkle:version>
+      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p><b>Settings fixes</b></p>
+<ul><li><b>Quicklinks and snippets scroll</b>: lists longer than six items can now be scrolled, so every quicklink and snippet can be selected and edited.</li><li><b>Window title</b>: the Settings window is titled &quot;Beacon Settings&quot; instead of &quot;Untitled&quot;.</li><li><b>Steady width</b>: Settings keeps the same width on every tab, and all eight tabs show in the toolbar.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/jimmitchell/beacon-releases/releases/download/v0.9.1/Beacon-0.9.1.dmg" type="application/octet-stream" sparkle:edSignature="0B5YHL2ZGITvUZniyjeu3xxjJu+Ix8FdLCVP2qE+gujmLn/oQqeAarcwrPi04oXLvmYuGK3P8IG24FEzbpc7CQ==" length="4155017"/>
+    </item>
+    <item>
       <title>Beacon 0.9.0</title>
       <pubDate>Fri, 27 Nov 2026 18:32:50 +0000</pubDate>
       <sparkle:version>62</sparkle:version>
