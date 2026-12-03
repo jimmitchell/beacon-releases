@@ -6,6 +6,18 @@
     <description>Updates for Beacon</description>
     <language>en</language>
     <item>
+      <title>Beacon 0.10.0</title>
+      <pubDate>Thu, 03 Dec 2026 04:29:23 +0000</pubDate>
+      <sparkle:version>66</sparkle:version>
+      <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p><b>Floating Notes</b>: a small note that stays above your other windows on every Space, for jotting things down while you work. Type &quot;floating notes&quot; (or &quot;scratchpad&quot;, or give it a hotkey) and start typing. The app you were using stays in front, Esc hides the note, and your text is there next time. It syncs to your other Macs, end-to-end encrypted.</p>
+<ul><li><b>Keep Awake</b>: stop your Mac and its display from going to sleep while you&#x27;re away from the keyboard. ↵ keeps it awake until you turn it off, and ⌘1–⌘4 keep it awake for 30 minutes, 1 hour, 2 hours or 4 hours. While it&#x27;s on, the menu bar icon becomes a cup.</li><li><b>More system commands</b>: Show Desktop, Start Screen Saver, Toggle Hidden Files (relaunches Finder), Volume Up, Volume Down and Toggle Mute. Give any of them a hotkey in Settings → Commands.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/jimmitchell/beacon-releases/releases/download/v0.10.0/Beacon-0.10.0.dmg" type="application/octet-stream" sparkle:edSignature="CpccmvJ5bKCJsEuzx+0xMrDZWNL/JzftzyzMvuEuL5WIKcgUnp05KXprSCXgBgLxQugKgr1s3Hvwgu+vRooAAQ==" length="4208976"/>
+    </item>
+    <item>
       <title>Beacon 0.9.1</title>
       <pubDate>Sun, 29 Nov 2026 21:37:53 +0000</pubDate>
       <sparkle:version>64</sparkle:version>
